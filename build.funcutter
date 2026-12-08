@@ -20,6 +20,14 @@ loader_version=0.19.1
 fabric_version=0.128.2+1.21.5
 java_version=21
 
+# 25w10a
+! 1.21.8
+! 1.21.5
+minecraft_version=25w10a
+minecraft_version_range=1.21.5-alpha.25.10.a
+loader_version=0.19.1
+java_version=21
+
 # 1.21.4
 ! 1.21.8
 ! 1.21.5
